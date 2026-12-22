@@ -1,0 +1,5 @@
+langgraph>=1.3,<2
+langchain>=1.3,<2
+pydantic
+pytest
+# plus your provider package, e.g. langchain-openai or langchain-anthropic
