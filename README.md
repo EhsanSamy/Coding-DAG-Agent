@@ -24,3 +24,8 @@ Output: `runs/<time>/repo` (code) and `runs/<time>/trace.json` (plan, tests, ord
 - The sandbox supports Python only. Extend the Dockerfile for other stacks.
 - `SANDBOX=local` runs model-written commands on your machine. Unsafe.
 - No checkpoint/resume or token budget yet.
+
+## Team Members
+- Ehsan Samy
+- Naden Mohamed
+- Reem Belal
